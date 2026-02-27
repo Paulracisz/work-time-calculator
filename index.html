@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work Time Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Work Time Calculator</h1>
+    <p class="subtitle">Calculate when you can leave work</p>
+    
+    <div class="input-group">
+      <label for="start-time">What time did you start work?</label>
+      <input type="time" id="start-time" min="06:30" max="08:30" step="60">
+      <p class="helper-text">Choose a time between 6:30 AM and 8:30 AM</p>
+    </div>
+
+    <button id="calculate-btn">Calculate Leave Time</button>
+
+    <div id="result" class="result hidden">
+      <div class="result-content">
+        <p class="result-label">You can leave at:</p>
+        <p class="result-time" id="leave-time">--:--</p>
+        <p class="breakdown" id="breakdown"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
